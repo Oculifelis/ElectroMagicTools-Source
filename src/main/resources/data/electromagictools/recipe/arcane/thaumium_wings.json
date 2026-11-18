@@ -1,0 +1,28 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 2
+    }
+  ],
+  "key": {
+    "X": "electromagictools:thaumium_wing"
+  },
+  "pattern": [
+    "XX"
+  ],
+  "research": {
+    "entry": "electromagictools:thaumium_wings",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:thaumium_wings",
+    "count": 1
+  },
+  "vis": 25
+}

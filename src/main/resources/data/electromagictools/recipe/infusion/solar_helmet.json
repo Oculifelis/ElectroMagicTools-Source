@@ -1,0 +1,48 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 25
+    }
+  ],
+  "catalyst": "electromagictools:quantum_goggles",
+  "components": [
+    "minecraft:daylight_detector",
+    "minecraft:glowstone",
+    "minecraft:diamond_block",
+    {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "thaumaturge:essentia_crystal",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:ordo"
+        }
+      }
+    }
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "electromagictools:solar_helmet"
+  },
+  "result": {
+    "id": "electromagictools:solar_helmet"
+  }
+}

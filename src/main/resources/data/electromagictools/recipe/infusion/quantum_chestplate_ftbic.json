@@ -1,0 +1,47 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 48
+    }
+  ],
+  "catalyst": "ftbic:quantum_chestplate",
+  "components": [
+    "minecraft:diamond",
+    "ftbic:iridium_plate",
+    "ftbic:iridium_plate",
+    "ftbic:iridium_plate",
+    "electromagictools:shield_block",
+    "electromagictools:shield_block"
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "electromagictools:quantum_chestplate"
+  },
+  "result": {
+    "id": "electromagictools:quantum_chestplate"
+  }
+}

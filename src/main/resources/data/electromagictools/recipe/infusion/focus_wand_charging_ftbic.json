@@ -1,0 +1,57 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 64
+    }
+  ],
+  "catalyst": "electromagictools:wand_charger",
+  "components": [
+    "electromagictools:focus_charging",
+    "ftbic:ev_battery",
+    "ftbic:iridium_plate",
+    "ftbic:iridium_plate"
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "electromagictools:focus_wand_charging"
+  },
+  "result": {
+    "id": "thaumaturge:focus_2",
+    "components": {
+      "thaumaturge:spell": {
+        "style": "channeled",
+        "root": {
+          "part": "thaumaturge:origin",
+          "children": [
+            {
+              "part": "electromagictools:wand_charging"
+            }
+          ]
+        }
+      },
+      "minecraft:item_name": {
+        "translate": "item.electromagictools.focus_wand_charging"
+      }
+    }
+  }
+}

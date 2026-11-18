@@ -1,0 +1,57 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.potentia_generator.title",
+  "parents": [
+    "electromagictools:electric_magic_tools",
+    "thaumaturge:infusion",
+    "thaumaturge:essentia_transport"
+  ],
+  "column": -2,
+  "row": 3,
+  "icons": [
+    "electromagictools:potentia_generator"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.potentia_generator.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.potentia_generator.stage_1",
+      "recipes": [
+        "electromagictools:infusion/potentia_generator",
+        "electromagictools:infusion/potentia_generator_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:alkimia",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

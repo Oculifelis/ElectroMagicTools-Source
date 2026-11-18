@@ -1,0 +1,157 @@
+{
+  "replace": false,
+  "values": {
+    "electromagictools:lightning_summoner": [
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 8
+      },
+      {
+        "aspect": "thaumaturge:aer",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 4
+      }
+    ],
+    "electromagictools:one_ring": [
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:desiderium",
+        "amount": 8
+      },
+      {
+        "aspect": "thaumaturge:tenebrae",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      }
+    ],
+    "electromagictools:the_legend": [
+      {
+        "aspect": "thaumaturge:instrumentum",
+        "amount": 8
+      },
+      {
+        "aspect": "thaumaturge:aversio",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:metallum",
+        "amount": 6
+      }
+    ],
+    "electromagictools:electric_cloud": [
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 6
+      },
+      {
+        "aspect": "thaumaturge:aer",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:lux",
+        "amount": 2
+      }
+    ],
+    "electromagictools:focus_charging": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 4
+      }
+    ],
+    "electromagictools:focus_christmas": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:gelum",
+        "amount": 4
+      }
+    ],
+    "electromagictools:focus_energy_ball": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 4
+      }
+    ],
+    "electromagictools:focus_explosion": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:ignis",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:perditio",
+        "amount": 2
+      }
+    ],
+    "electromagictools:focus_shield": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:praemunio",
+        "amount": 4
+      }
+    ],
+    "electromagictools:focus_wand_charging": [
+      {
+        "aspect": "thaumaturge:praecantatio",
+        "amount": 4
+      },
+      {
+        "aspect": "thaumaturge:vitreus",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:potentia",
+        "amount": 2
+      },
+      {
+        "aspect": "thaumaturge:auram",
+        "amount": 2
+      }
+    ]
+  }
+}

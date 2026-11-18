@@ -1,0 +1,9 @@
+{
+  "values": [
+    "#minecraft:mineable/axe",
+    "#minecraft:leaves",
+    "#minecraft:wool",
+    "minecraft:cobweb",
+    "minecraft:vine"
+  ]
+}

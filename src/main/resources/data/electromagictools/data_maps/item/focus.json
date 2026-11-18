@@ -1,0 +1,42 @@
+{
+  "values": {
+    "electromagictools:focus_explosion": {
+      "vis": {
+        "thaumaturge:ignis": 2.0,
+        "thaumaturge:perditio": 2.0
+      },
+      "power": 1.0
+    },
+    "electromagictools:focus_energy_ball": {
+      "energy": 40960
+    },
+    "electromagictools:focus_shield": {
+      "vis": {
+        "thaumaturge:ordo": 0.05,
+        "thaumaturge:aqua": 0.05,
+        "thaumaturge:aer": 0.05
+      }
+    },
+    "electromagictools:focus_christmas": {
+      "vis": {
+        "thaumaturge:ordo": 5.0,
+        "thaumaturge:aer": 5.0
+      }
+    },
+    "electromagictools:focus_charging": {
+      "vis": {
+        "thaumaturge:ignis": 0.1,
+        "thaumaturge:aqua": 0.1,
+        "thaumaturge:aer": 0.1,
+        "thaumaturge:terra": 0.1,
+        "thaumaturge:ordo": 0.1,
+        "thaumaturge:perditio": 0.1
+      },
+      "power": 512
+    },
+    "electromagictools:focus_wand_charging": {
+      "energy": 80000,
+      "power": 1.0
+    }
+  }
+}

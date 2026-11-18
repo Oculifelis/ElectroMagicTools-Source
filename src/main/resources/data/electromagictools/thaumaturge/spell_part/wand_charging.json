@@ -1,0 +1,16 @@
+{
+  "aspect": "thaumaturge:potentia",
+  "behavior": {
+    "type": "electromagictools:wand_charge",
+    "energy_per_piece": 320000, "centivis_per_primal": 400
+  },
+  "color": 11184895,
+  "complexity": 3,
+  "fx": "thaumaturge:spark",
+  "icon": "electromagictools:textures/foci/wand_charging.png",
+  "research": {
+    "entry": "electromagictools:focus_wand_charging"
+  },
+  "vis": 0.0,
+  "max_per_spell": 1
+}

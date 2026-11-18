@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "thaumaturge:taint_fibre",
+    "Y": "minecraft:feather"
+  },
+  "pattern": [
+    " X ",
+    "XYX",
+    " X "
+  ],
+  "result": {
+    "id": "electromagictools:tainted_feather",
+    "count": 1
+  }
+}

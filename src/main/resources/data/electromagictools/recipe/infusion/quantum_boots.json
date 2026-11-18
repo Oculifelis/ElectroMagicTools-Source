@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 64
+    }
+  ],
+  "catalyst": "electromagictools:nano_boots",
+  "components": [
+    "minecraft:diamond_block",
+    "minecraft:netherite_boots",
+    "minecraft:heart_of_the_sea",
+    "minecraft:diamond_block"
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "electromagictools:quantum_boots"
+  },
+  "result": {
+    "id": "electromagictools:quantum_boots"
+  }
+}

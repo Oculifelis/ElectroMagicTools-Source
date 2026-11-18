@@ -1,0 +1,29 @@
+{
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 128
+    }
+  ],
+  "catalyst": "electromagictools:potentia_generator",
+  "components": [
+    "minecraft:gold_block",
+    "minecraft:gold_block",
+    "minecraft:gold_block",
+    "minecraft:gold_block",
+    "minecraft:gold_block",
+    "minecraft:gold_block"
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "electromagictools:lucrum_generator"
+  },
+  "result": {
+    "id": "electromagictools:lucrum_generator"
+  }
+}

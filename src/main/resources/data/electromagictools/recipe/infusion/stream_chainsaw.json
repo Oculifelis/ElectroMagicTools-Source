@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 32
+    }
+  ],
+  "catalyst": "electromagictools:thaumium_chainsaw",
+  "components": [
+    "minecraft:water_bucket",
+    "thaumaturge:elemental_axe",
+    "thaumaturge:log_greatwood",
+    "minecraft:diamond_block",
+    "minecraft:heart_of_the_sea",
+    "thaumaturge:mechanism_complex"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:stream_chainsaw"
+  },
+  "result": {
+    "id": "electromagictools:stream_chainsaw"
+  }
+}

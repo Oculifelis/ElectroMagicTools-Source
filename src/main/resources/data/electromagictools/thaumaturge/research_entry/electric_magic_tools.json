@@ -1,0 +1,35 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.electric_magic_tools.title",
+  "parents": [
+    "thaumaturge:base_artifice"
+  ],
+  "column": 0,
+  "row": 0,
+  "meta": [
+    "round"
+  ],
+  "icons": [
+    "electromagictools:textures/misc/category_icon.png"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.electric_magic_tools.stage_0"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

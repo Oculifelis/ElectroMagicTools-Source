@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 16
+    }
+  ],
+  "catalyst": "electromagictools:compressed_solar",
+  "research": {
+    "entry": "electromagictools:aqua_solars"
+  },
+  "result": {
+    "id": "electromagictools:compressed_aqua_solar"
+  }
+}

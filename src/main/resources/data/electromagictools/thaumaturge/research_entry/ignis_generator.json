@@ -1,0 +1,45 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.ignis_generator.title",
+  "parents": [
+    "electromagictools:potentia_generator"
+  ],
+  "column": -3,
+  "row": 4,
+  "icons": [
+    "electromagictools:ignis_generator"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.ignis_generator.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.ignis_generator.stage_1",
+      "recipes": [
+        "electromagictools:crucible/ignis_generator"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 4
+    }
+  ],
+  "complexity": 1
+}

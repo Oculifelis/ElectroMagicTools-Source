@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "minecraft:feather",
+    "Y": "electromagictools:duct_tape"
+  },
+  "pattern": [
+    "XYX",
+    "YXY",
+    "XYX"
+  ],
+  "result": {
+    "id": "electromagictools:feather_mesh",
+    "count": 1
+  }
+}

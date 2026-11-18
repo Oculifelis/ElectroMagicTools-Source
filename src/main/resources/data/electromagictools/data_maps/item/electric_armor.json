@@ -1,0 +1,105 @@
+{
+  "values": {
+    "electromagictools:nano_goggles": {
+      "drain": 160,
+      "night_vision": true
+    },
+    "electromagictools:quantum_goggles": {
+      "drain": 320,
+      "night_vision": true,
+      "cure_effects": true,
+      "feed": true,
+      "air": true
+    },
+    "electromagictools:solar_helmet": {
+      "drain": 320,
+      "solar": 327680,
+      "solar_night": 20480,
+      "night_vision": true,
+      "cure_effects": true,
+      "feed": true,
+      "air": true
+    },
+    "electromagictools:electric_boots": {
+      "drain": 80,
+      "fall_cost": 8000,
+      "bonuses": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.2,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.15,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:step_height",
+          "amount": 0.5,
+          "operation": "add_value"
+        }
+      ]
+    },
+    "electromagictools:nano_boots": {
+      "drain": 160,
+      "fall_cost": 40000,
+      "bonuses": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.45,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.3,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:step_height",
+          "amount": 0.5,
+          "operation": "add_value"
+        }
+      ]
+    },
+    "electromagictools:quantum_boots": {
+      "drain": 320,
+      "fall_cost": 160000,
+      "bonuses": [
+        {
+          "attribute": "minecraft:movement_speed",
+          "amount": 0.7,
+          "operation": "add_multiplied_base"
+        },
+        {
+          "attribute": "minecraft:jump_strength",
+          "amount": 0.45,
+          "operation": "add_value"
+        },
+        {
+          "attribute": "minecraft:step_height",
+          "amount": 0.5,
+          "operation": "add_value"
+        }
+      ]
+    },
+    "electromagictools:feather_wings": {
+      "fall_multiplier": 0.75
+    },
+    "electromagictools:thaumium_wings": {
+      "fall_multiplier": 0.5
+    },
+    "electromagictools:nano_wings": {
+      "fall_multiplier": 0.2,
+      "glide_drain": 400
+    },
+    "electromagictools:quantum_wings": {
+      "fall_multiplier": 0.0,
+      "glide_drain": 800
+    },
+    "electromagictools:quantum_chestplate": {
+      "drain": 2000,
+      "flight": true
+    }
+  }
+}

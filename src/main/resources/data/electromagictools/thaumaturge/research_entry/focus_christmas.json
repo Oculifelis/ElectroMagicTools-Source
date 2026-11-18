@@ -1,0 +1,50 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.focus_christmas.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 3,
+  "row": 3,
+  "icons": [
+    "electromagictools:focus_christmas"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.focus_christmas.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.focus_christmas.stage_1",
+      "recipes": [
+        "electromagictools:arcane/focus_christmas"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:gelum",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "electromagictools:block/wandcharger",
+    "side": "electromagictools:block/side",
+    "top": "electromagictools:block/top",
+    "bottom": "electromagictools:block/side"
+  }
+}

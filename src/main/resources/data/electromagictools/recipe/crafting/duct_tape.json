@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "electromagictools:glue",
+    "Y": "minecraft:paper"
+  },
+  "pattern": [
+    "XXX",
+    "YYY",
+    "XXX"
+  ],
+  "result": {
+    "id": "electromagictools:duct_tape",
+    "count": 1
+  }
+}

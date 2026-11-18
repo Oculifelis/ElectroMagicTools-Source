@@ -1,0 +1,35 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.the_legend.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 5,
+  "row": -5,
+  "meta": [
+    "round"
+  ],
+  "icons": [
+    "electromagictools:the_legend"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.the_legend.stage_0"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

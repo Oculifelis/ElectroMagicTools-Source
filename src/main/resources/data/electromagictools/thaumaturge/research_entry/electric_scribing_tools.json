@@ -1,0 +1,51 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.electric_scribing_tools.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": -6,
+  "row": -5,
+  "icons": [
+    "electromagictools:electric_scribing_tools"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.electric_scribing_tools.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.electric_scribing_tools.stage_1",
+      "recipes": [
+        "electromagictools:arcane/electric_scribing_tools",
+        "electromagictools:arcane/electric_scribing_tools_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:cognitio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

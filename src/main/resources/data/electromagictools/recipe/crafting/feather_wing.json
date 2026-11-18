@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "electromagictools:feather_mesh",
+    "Y": "electromagictools:glue",
+    "Z": "electromagictools:cardboard"
+  },
+  "pattern": [
+    "XYZ",
+    "XYZ",
+    "XYZ"
+  ],
+  "result": {
+    "id": "electromagictools:feather_wing",
+    "count": 1
+  }
+}

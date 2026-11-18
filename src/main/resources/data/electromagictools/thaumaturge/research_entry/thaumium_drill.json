@@ -1,0 +1,55 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.thaumium_drill.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": -1,
+  "row": -2,
+  "icons": [
+    "electromagictools:thaumium_drill"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.thaumium_drill.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.thaumium_drill.stage_1",
+      "recipes": [
+        "electromagictools:infusion/thaumium_drill",
+        "electromagictools:infusion/thaumium_drill_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 6
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

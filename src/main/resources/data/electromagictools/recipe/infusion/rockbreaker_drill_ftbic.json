@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 32
+    }
+  ],
+  "catalyst": "electromagictools:thaumium_drill",
+  "components": [
+    "minecraft:flint_and_steel",
+    "minecraft:fire_charge",
+    "thaumaturge:elemental_pickaxe",
+    "thaumaturge:elemental_shovel",
+    "ftbic:energy_crystal",
+    "ftbic:reinforced_stone",
+    "ftbic:iridium_plate",
+    "ftbic:overclocker_upgrade"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:rockbreaker_drill"
+  },
+  "result": {
+    "id": "electromagictools:rockbreaker_drill"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 32
+    }
+  ],
+  "catalyst": "electromagictools:mjolnir",
+  "components": [
+    "electromagictools:lightning_summoner",
+    "electromagictools:lightning_summoner",
+    "minecraft:cobweb",
+    "thaumaturge:focus_3",
+    "thaumaturge:elemental_sword",
+    "ftbic:energy_crystal",
+    "ftbic:iridium_plate",
+    "ftbic:iridium_plate",
+    "minecraft:netherite_sword"
+  ],
+  "instability": 10,
+  "research": {
+    "entry": "electromagictools:supercharged_mjolnir"
+  },
+  "result": {
+    "id": "electromagictools:supercharged_mjolnir"
+  }
+}

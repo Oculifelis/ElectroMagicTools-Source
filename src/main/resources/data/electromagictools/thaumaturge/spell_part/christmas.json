@@ -1,0 +1,15 @@
+{
+  "aspect": "thaumaturge:gelum",
+  "behavior": {
+    "type": "electromagictools:snow_golem",
+    "reach": 5.0, "sound": "minecraft:entity.snow_golem.ambient"
+  },
+  "color": 15138815,
+  "complexity": 3,
+  "fx": "thaumaturge:frost",
+  "icon": "electromagictools:textures/foci/christmas.png",
+  "research": {
+    "entry": "electromagictools:focus_christmas"
+  },
+  "vis": 9.4
+}

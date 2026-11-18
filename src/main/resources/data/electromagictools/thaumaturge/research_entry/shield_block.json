@@ -1,0 +1,50 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.shield_block.title",
+  "parents": [
+    "electromagictools:focus_shield"
+  ],
+  "column": 4,
+  "row": 5,
+  "icons": [
+    "electromagictools:shield_block"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.shield_block.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.shield_block.stage_1",
+      "recipes": [
+        "electromagictools:arcane/shield_block"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

@@ -1,0 +1,41 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 32
+    }
+  ],
+  "catalyst": "thaumaturge:traveller_boots",
+  "components": [
+    "minecraft:diamond",
+    "thaumaturge:mechanism_simple",
+    "#c:storage_blocks/redstone",
+    "minecraft:leather_boots",
+    "#c:storage_blocks/redstone"
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "electromagictools:electric_boots"
+  },
+  "result": {
+    "id": "electromagictools:electric_boots"
+  }
+}

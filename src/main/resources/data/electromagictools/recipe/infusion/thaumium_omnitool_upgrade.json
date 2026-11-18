@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 25
+    }
+  ],
+  "catalyst": "electromagictools:diamond_omnitool",
+  "components": [
+    "minecraft:diamond_block",
+    "thaumaturge:tube",
+    "thaumaturge:tube",
+    "minecraft:diamond_block",
+    "thaumaturge:mechanism_complex",
+    "thaumaturge:plate_thaumium"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:thaumium_omnitool"
+  },
+  "result": {
+    "id": "electromagictools:thaumium_omnitool"
+  }
+}

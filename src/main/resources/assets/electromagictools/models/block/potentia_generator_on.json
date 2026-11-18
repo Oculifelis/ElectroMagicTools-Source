@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "electromagictools:block/potentia_generator_front_on",
+    "side": "electromagictools:block/essentia_generator_side",
+    "top": "electromagictools:block/potentia_generator_top",
+    "bottom": "electromagictools:block/potentia_generator_top"
+  }
+}

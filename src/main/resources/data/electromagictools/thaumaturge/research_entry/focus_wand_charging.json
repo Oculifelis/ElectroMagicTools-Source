@@ -1,0 +1,51 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.focus_wand_charging.title",
+  "parents": [
+    "electromagictools:focus_charging"
+  ],
+  "column": 7,
+  "row": 3,
+  "icons": [
+    "electromagictools:focus_wand_charging"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.focus_wand_charging.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.focus_wand_charging.stage_1",
+      "recipes": [
+        "electromagictools:infusion/focus_wand_charging",
+        "electromagictools:infusion/focus_wand_charging_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 4
+    }
+  ],
+  "complexity": 3
+}

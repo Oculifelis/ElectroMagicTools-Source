@@ -1,0 +1,55 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.rockbreaker_drill.title",
+  "parents": [
+    "electromagictools:thaumium_drill"
+  ],
+  "column": 0,
+  "row": -4,
+  "icons": [
+    "electromagictools:rockbreaker_drill"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.rockbreaker_drill.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.rockbreaker_drill.stage_1",
+      "recipes": [
+        "electromagictools:infusion/rockbreaker_drill",
+        "electromagictools:infusion/rockbreaker_drill_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

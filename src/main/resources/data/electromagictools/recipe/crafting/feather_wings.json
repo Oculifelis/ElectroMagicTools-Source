@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "X": "electromagictools:feather_wing"
+  },
+  "pattern": [
+    "XX"
+  ],
+  "result": {
+    "id": "electromagictools:feather_wings",
+    "count": 1
+  }
+}

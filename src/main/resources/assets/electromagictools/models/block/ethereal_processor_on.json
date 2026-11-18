@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "electromagictools:block/etherealmaceratorfrontactive",
+    "side": "electromagictools:block/etherealmacerator",
+    "top": "electromagictools:block/etherealmaceratortop",
+    "bottom": "electromagictools:block/etherealmacerator"
+  }
+}

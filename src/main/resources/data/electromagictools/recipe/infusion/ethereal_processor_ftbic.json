@@ -1,0 +1,39 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 16
+    }
+  ],
+  "catalyst": "ftbic:macerator",
+  "components": [
+    "minecraft:end_stone",
+    "minecraft:end_stone",
+    "minecraft:iron_block",
+    "minecraft:iron_block",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium"
+  ],
+  "instability": 3,
+  "research": {
+    "entry": "electromagictools:ethereal_processor"
+  },
+  "result": {
+    "id": "electromagictools:ethereal_processor"
+  }
+}

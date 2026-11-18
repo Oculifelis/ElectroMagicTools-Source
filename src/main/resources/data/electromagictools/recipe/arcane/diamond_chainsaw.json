@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 4
+    }
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "X": "minecraft:iron_axe",
+    "C": "#c:storage_blocks/redstone",
+    "I": "minecraft:iron_ingot"
+  },
+  "pattern": [
+    " D ",
+    "DXD",
+    "ICI"
+  ],
+  "research": {
+    "entry": "electromagictools:diamond_chainsaw",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:diamond_chainsaw",
+    "count": 1
+  },
+  "vis": 25
+}

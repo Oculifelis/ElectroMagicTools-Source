@@ -1,0 +1,51 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.ethereal_processor.title",
+  "parents": [
+    "electromagictools:electric_magic_tools",
+    "thaumaturge:infusion"
+  ],
+  "column": -1,
+  "row": 2,
+  "icons": [
+    "electromagictools:ethereal_processor"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.ethereal_processor.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.ethereal_processor.stage_1",
+      "recipes": [
+        "electromagictools:infusion/ethereal_processor",
+        "electromagictools:infusion/ethereal_processor_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

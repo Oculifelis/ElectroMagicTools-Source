@@ -1,0 +1,38 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 8
+    }
+  ],
+  "key": {
+    "D": "minecraft:diamond",
+    "A": "ftbic:advanced_circuit",
+    "B": "electromagictools:iron_omnitool"
+  },
+  "pattern": [
+    "DAD",
+    "DBD",
+    "DAD"
+  ],
+  "research": {
+    "entry": "electromagictools:diamond_omnitool",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:diamond_omnitool",
+    "count": 1
+  },
+  "vis": 50
+}

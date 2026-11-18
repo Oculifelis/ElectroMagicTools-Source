@@ -1,0 +1,45 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    }
+  ],
+  "catalyst": "electromagictools:thaumium_wings",
+  "components": [
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:obsidian",
+    "minecraft:diamond_chestplate",
+    "thaumaturge:nitor_yellow"
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "electromagictools:nano_wings"
+  },
+  "result": {
+    "id": "electromagictools:nano_wings"
+  }
+}

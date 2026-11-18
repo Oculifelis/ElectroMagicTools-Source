@@ -1,0 +1,106 @@
+{
+  "values": {
+    "electromagictools:compressed_solar": {
+      "output": 600,
+      "buffer": 600000
+    },
+    "electromagictools:compressed_ordo_solar": {
+      "output": 600,
+      "mode": "ordo",
+      "buffer": 600000
+    },
+    "electromagictools:compressed_perditio_solar": {
+      "output": 600,
+      "mode": "perditio",
+      "buffer": 600000
+    },
+    "electromagictools:compressed_aer_solar": {
+      "output": 600,
+      "mode": "aer",
+      "buffer": 600000
+    },
+    "electromagictools:compressed_terra_solar": {
+      "output": 600,
+      "mode": "terra",
+      "buffer": 600000
+    },
+    "electromagictools:compressed_aqua_solar": {
+      "output": 600,
+      "mode": "aqua",
+      "buffer": 600000
+    },
+    "electromagictools:compressed_ignis_solar": {
+      "output": 600,
+      "mode": "ignis",
+      "buffer": 600000
+    },
+    "electromagictools:double_compressed_solar": {
+      "output": 4800,
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_ordo_solar": {
+      "output": 4800,
+      "mode": "ordo",
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_perditio_solar": {
+      "output": 4800,
+      "mode": "perditio",
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_aer_solar": {
+      "output": 4800,
+      "mode": "aer",
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_terra_solar": {
+      "output": 4800,
+      "mode": "terra",
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_aqua_solar": {
+      "output": 4800,
+      "mode": "aqua",
+      "buffer": 4800000
+    },
+    "electromagictools:double_compressed_ignis_solar": {
+      "output": 4800,
+      "mode": "ignis",
+      "buffer": 4800000
+    },
+    "electromagictools:triple_compressed_solar": {
+      "output": 38000,
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_ordo_solar": {
+      "output": 38000,
+      "mode": "ordo",
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_perditio_solar": {
+      "output": 38000,
+      "mode": "perditio",
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_aer_solar": {
+      "output": 38000,
+      "mode": "aer",
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_terra_solar": {
+      "output": 38000,
+      "mode": "terra",
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_aqua_solar": {
+      "output": 38000,
+      "mode": "aqua",
+      "buffer": 38000000
+    },
+    "electromagictools:triple_compressed_ignis_solar": {
+      "output": 38000,
+      "mode": "ignis",
+      "buffer": 38000000
+    }
+  }
+}

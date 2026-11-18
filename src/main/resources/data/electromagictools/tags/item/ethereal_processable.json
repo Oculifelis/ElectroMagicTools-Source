@@ -1,0 +1,10 @@
+{
+  "values": [
+    "#c:ores",
+    "#c:raw_materials",
+    {
+      "id": "#thaumaturge:clusters",
+      "required": false
+    }
+  ]
+}

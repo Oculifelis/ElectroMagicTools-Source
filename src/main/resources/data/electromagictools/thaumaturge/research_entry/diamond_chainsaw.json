@@ -1,0 +1,51 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.diamond_chainsaw.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 5,
+  "row": -6,
+  "icons": [
+    "electromagictools:diamond_chainsaw"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.diamond_chainsaw.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.diamond_chainsaw.stage_1",
+      "recipes": [
+        "electromagictools:arcane/diamond_chainsaw",
+        "electromagictools:arcane/diamond_chainsaw_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

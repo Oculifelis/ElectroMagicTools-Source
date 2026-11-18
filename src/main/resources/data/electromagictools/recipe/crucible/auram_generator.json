@@ -1,0 +1,20 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 8
+    }
+  ],
+  "catalyst": "electromagictools:potentia_generator",
+  "research": {
+    "entry": "electromagictools:auram_generator"
+  },
+  "result": {
+    "id": "electromagictools:auram_generator"
+  }
+}

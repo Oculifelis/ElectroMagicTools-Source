@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 48
+    }
+  ],
+  "catalyst": "thaumaturge:ring_apprentice",
+  "components": [
+    "electromagictools:electric_boots",
+    "thaumaturge:alumentum",
+    "minecraft:blast_furnace",
+    "minecraft:daylight_detector",
+    "minecraft:lava_bucket",
+    "minecraft:water_bucket",
+    "minecraft:heart_of_the_sea"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:armor_charging_ring"
+  },
+  "result": {
+    "id": "electromagictools:armor_charging_ring"
+  }
+}

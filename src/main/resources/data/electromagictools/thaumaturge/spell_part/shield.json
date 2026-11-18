@@ -1,0 +1,16 @@
+{
+  "aspect": "thaumaturge:praemunio",
+  "behavior": {
+    "type": "electromagictools:shield",
+    "radius": 2.5, "push": 0.2, "clear_effects": true
+  },
+  "color": 14216447,
+  "complexity": 3,
+  "fx": "thaumaturge:ward",
+  "icon": "electromagictools:textures/foci/shield.png",
+  "research": {
+    "entry": "electromagictools:focus_shield"
+  },
+  "vis": 2.4,
+  "max_per_spell": 1
+}

@@ -1,0 +1,45 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.aer_generator.title",
+  "parents": [
+    "electromagictools:potentia_generator"
+  ],
+  "column": -2,
+  "row": 6,
+  "icons": [
+    "electromagictools:aer_generator"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.aer_generator.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:alchemy",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.aer_generator.stage_1",
+      "recipes": [
+        "electromagictools:crucible/aer_generator"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    }
+  ],
+  "complexity": 1
+}

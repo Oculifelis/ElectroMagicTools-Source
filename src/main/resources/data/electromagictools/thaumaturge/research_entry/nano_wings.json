@@ -1,0 +1,52 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.nano_wings.title",
+  "parents": [
+    "electromagictools:thaumium_wings",
+    "thaumaturge:infusion"
+  ],
+  "column": 0,
+  "row": 6,
+  "icons": [
+    "electromagictools:nano_wings"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.nano_wings.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.nano_wings.stage_1",
+      "recipes": [
+        "electromagictools:infusion/nano_wings",
+        "electromagictools:infusion/nano_wings_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

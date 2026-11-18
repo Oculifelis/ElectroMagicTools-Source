@@ -1,0 +1,56 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.feather_wings.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 0,
+  "row": 2,
+  "icons": [
+    "electromagictools:feather_wings"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.feather_wings.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.feather_wings.stage_1",
+      "recipes": [
+        "electromagictools:crafting/feather_wings",
+        "electromagictools:crafting/feather_wing",
+        "electromagictools:crafting/feather_mesh",
+        "electromagictools:crafting/duct_tape",
+        "electromagictools:crafting/cardboard",
+        "electromagictools:smelting/glue",
+        "electromagictools:smelting/glue_from_rubber"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

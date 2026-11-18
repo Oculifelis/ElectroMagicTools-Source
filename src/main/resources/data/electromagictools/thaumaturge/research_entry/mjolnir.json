@@ -1,0 +1,53 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.mjolnir.title",
+  "parents": [
+    "electromagictools:the_legend",
+    "electromagictools:lightning_summoner",
+    "thaumaturge:infusion"
+  ],
+  "column": -5,
+  "row": 5,
+  "icons": [
+    "electromagictools:mjolnir"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.mjolnir.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.mjolnir.stage_1",
+      "recipes": [
+        "electromagictools:infusion/mjolnir",
+        "electromagictools:infusion/mjolnir_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

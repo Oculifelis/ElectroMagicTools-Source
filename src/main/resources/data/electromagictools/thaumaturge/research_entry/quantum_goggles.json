@@ -1,0 +1,55 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.quantum_goggles.title",
+  "parents": [
+    "electromagictools:nano_goggles"
+  ],
+  "column": 3,
+  "row": -2,
+  "icons": [
+    "electromagictools:quantum_goggles"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.quantum_goggles.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.quantum_goggles.stage_1",
+      "recipes": [
+        "electromagictools:infusion/quantum_goggles",
+        "electromagictools:infusion/quantum_goggles_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 2
+    }
+  ],
+  "complexity": 3
+}

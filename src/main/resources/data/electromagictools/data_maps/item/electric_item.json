@@ -1,0 +1,130 @@
+{
+  "values": {
+    "electromagictools:thaumium_drill": {
+      "capacity": 800000,
+      "transfer": 800,
+      "cost": 2000
+    },
+    "electromagictools:electric_goggles": {
+      "capacity": 800000,
+      "transfer": 800,
+      "cost": 0
+    },
+    "electromagictools:diamond_chainsaw": {
+      "capacity": 400000,
+      "transfer": 2400,
+      "cost": 1600,
+      "hit_cost": 2400,
+      "hit_damage": 12
+    },
+    "electromagictools:thaumium_chainsaw": {
+      "capacity": 800000,
+      "transfer": 4800,
+      "cost": 2000,
+      "hit_cost": 2800,
+      "hit_damage": 12
+    },
+    "electromagictools:stream_chainsaw": {
+      "capacity": 8000000,
+      "transfer": 7200,
+      "cost": 3200,
+      "fell": 64,
+      "hit_cost": 4000,
+      "hit_damage": 12
+    },
+    "electromagictools:rockbreaker_drill": {
+      "capacity": 8000000,
+      "transfer": 8000,
+      "cost": 2800,
+      "area": 1,
+      "hit_cost": 3200,
+      "hit_damage": 12,
+      "ignite": 2
+    },
+    "electromagictools:iron_omnitool": {
+      "capacity": 400000,
+      "transfer": 1600,
+      "cost": 800,
+      "hit_cost": 1000,
+      "hit_damage": 8
+    },
+    "electromagictools:diamond_omnitool": {
+      "capacity": 800000,
+      "transfer": 3200,
+      "cost": 1600,
+      "hit_cost": 2000,
+      "hit_damage": 10
+    },
+    "electromagictools:thaumium_omnitool": {
+      "capacity": 1600000,
+      "transfer": 6400,
+      "cost": 2400,
+      "hit_cost": 5200,
+      "hit_damage": 10
+    },
+    "electromagictools:hoe_of_growth": {
+      "capacity": 1600000,
+      "transfer": 8000,
+      "cost": 200,
+      "special_cost": 2000
+    },
+    "electromagictools:electric_scribing_tools": {
+      "capacity": 3200,
+      "transfer": 40,
+      "cost": 8
+    },
+    "electromagictools:nano_goggles": {
+      "capacity": 8000000,
+      "transfer": 12800,
+      "cost": 0
+    },
+    "electromagictools:quantum_goggles": {
+      "capacity": 80000000,
+      "transfer": 96000,
+      "cost": 0
+    },
+    "electromagictools:solar_helmet": {
+      "capacity": 160000000,
+      "transfer": 144000,
+      "cost": 0
+    },
+    "electromagictools:electric_boots": {
+      "capacity": 800000,
+      "transfer": 800,
+      "cost": 0
+    },
+    "electromagictools:nano_boots": {
+      "capacity": 8000000,
+      "transfer": 12800,
+      "cost": 0
+    },
+    "electromagictools:quantum_boots": {
+      "capacity": 80000000,
+      "transfer": 96000,
+      "cost": 0
+    },
+    "electromagictools:nano_wings": {
+      "capacity": 8000000,
+      "transfer": 12800,
+      "cost": 0
+    },
+    "electromagictools:quantum_wings": {
+      "capacity": 80000000,
+      "transfer": 96000,
+      "cost": 0
+    },
+    "electromagictools:quantum_chestplate": {
+      "capacity": 160000000,
+      "transfer": 144000,
+      "cost": 0
+    },
+    "electromagictools:supercharged_mjolnir": {
+      "capacity": 16000000,
+      "transfer": 800,
+      "cost": 0,
+      "hit_cost": 40000,
+      "hit_damage": 19.0,
+      "special_cost": 600000
+    }
+  }
+}

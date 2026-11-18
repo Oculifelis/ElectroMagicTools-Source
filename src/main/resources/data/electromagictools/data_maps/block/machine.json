@@ -1,0 +1,11 @@
+{
+  "values": {
+    "electromagictools:wand_charger": {
+      "buffer": 8000000,
+      "input": 65536,
+      "cost": 400000,
+      "ticks": 1,
+      "amount": 100
+    }
+  }
+}

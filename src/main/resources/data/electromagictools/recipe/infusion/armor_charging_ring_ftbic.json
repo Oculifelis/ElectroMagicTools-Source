@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 64
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 48
+    }
+  ],
+  "catalyst": "thaumaturge:ring_apprentice",
+  "components": [
+    "electromagictools:electric_boots",
+    "ftbic:basic_generator",
+    "ftbic:geothermal_generator",
+    "ftbic:lv_solar_panel",
+    "ftbic:wind_mill",
+    "ftbic:mv_battery",
+    "ftbic:nuclear_reactor"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:armor_charging_ring"
+  },
+  "result": {
+    "id": "electromagictools:armor_charging_ring"
+  }
+}

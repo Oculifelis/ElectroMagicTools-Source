@@ -1,0 +1,67 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:vitreus",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:vinculum",
+      "amount": 20
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 16
+    }
+  ],
+  "catalyst": "thaumaturge:focus_2",
+  "components": [
+    "minecraft:deepslate_bricks",
+    "minecraft:tinted_glass",
+    "minecraft:deepslate_bricks",
+    "minecraft:tinted_glass",
+    "minecraft:soul_sand",
+    "minecraft:obsidian",
+    "minecraft:obsidian"
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "electromagictools:focus_shield"
+  },
+  "result": {
+    "id": "thaumaturge:focus_2",
+    "components": {
+      "thaumaturge:spell": {
+        "style": "channeled",
+        "root": {
+          "part": "thaumaturge:origin",
+          "children": [
+            {
+              "part": "electromagictools:shield"
+            }
+          ]
+        }
+      },
+      "minecraft:item_name": {
+        "translate": "item.electromagictools.focus_shield"
+      }
+    }
+  }
+}

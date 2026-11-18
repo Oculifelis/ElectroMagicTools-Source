@@ -1,0 +1,28 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "ftbic:macerating",
+  "inputs": [
+    {
+      "ingredient": "thaumaturge:cluster_lead"
+    }
+  ],
+  "outputs": [
+    {
+      "item": {
+        "id": "ftbic:lead_dust",
+        "count": 2
+      }
+    },
+    {
+      "chance": 0.35,
+      "item": {
+        "id": "ftbic:lead_dust"
+      }
+    }
+  ]
+}

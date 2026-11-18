@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 4
+    }
+  ],
+  "key": {
+    "P": "minecraft:iron_pickaxe",
+    "A": "minecraft:iron_axe",
+    "S": "minecraft:iron_shovel",
+    "R": "ftbic:lv_battery",
+    "I": "ftbic:iron_plate"
+  },
+  "pattern": [
+    "PAS",
+    "IRI",
+    " I "
+  ],
+  "research": {
+    "entry": "electromagictools:iron_omnitool",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:iron_omnitool",
+    "count": 1
+  },
+  "vis": 25
+}

@@ -1,0 +1,35 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.lightning_summoner.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 6,
+  "row": -5,
+  "meta": [
+    "round"
+  ],
+  "icons": [
+    "electromagictools:lightning_summoner"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.lightning_summoner.stage_0"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

@@ -1,0 +1,40 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 25
+    }
+  ],
+  "catalyst": "electromagictools:nano_goggles",
+  "components": [
+    "minecraft:diamond",
+    "minecraft:milk_bucket",
+    "ftbic:quantum_helmet",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "ftbic:iridium_plate",
+    "ftbic:advanced_circuit"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:quantum_goggles"
+  },
+  "result": {
+    "id": "electromagictools:quantum_goggles"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.supercharged_mjolnir.title",
+  "parents": [
+    "electromagictools:mjolnir"
+  ],
+  "column": -6,
+  "row": 6,
+  "icons": [
+    "electromagictools:supercharged_mjolnir"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.supercharged_mjolnir.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.supercharged_mjolnir.stage_1",
+      "recipes": [
+        "electromagictools:infusion/supercharged_mjolnir",
+        "electromagictools:infusion/supercharged_mjolnir_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:bestia",
+      "amount": 3
+    }
+  ],
+  "complexity": 3
+}

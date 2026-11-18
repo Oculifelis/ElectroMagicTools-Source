@@ -1,0 +1,33 @@
+{
+  "values": [
+    "electromagictools:potentia_generator",
+    "electromagictools:ignis_generator",
+    "electromagictools:auram_generator",
+    "electromagictools:arbor_generator",
+    "electromagictools:aer_generator",
+    "electromagictools:lucrum_generator",
+    "electromagictools:wand_charger",
+    "electromagictools:ethereal_processor",
+    "electromagictools:compressed_solar",
+    "electromagictools:compressed_ordo_solar",
+    "electromagictools:compressed_perditio_solar",
+    "electromagictools:compressed_aer_solar",
+    "electromagictools:compressed_terra_solar",
+    "electromagictools:compressed_aqua_solar",
+    "electromagictools:compressed_ignis_solar",
+    "electromagictools:double_compressed_solar",
+    "electromagictools:double_compressed_ordo_solar",
+    "electromagictools:double_compressed_perditio_solar",
+    "electromagictools:double_compressed_aer_solar",
+    "electromagictools:double_compressed_terra_solar",
+    "electromagictools:double_compressed_aqua_solar",
+    "electromagictools:double_compressed_ignis_solar",
+    "electromagictools:triple_compressed_solar",
+    "electromagictools:triple_compressed_ordo_solar",
+    "electromagictools:triple_compressed_perditio_solar",
+    "electromagictools:triple_compressed_aer_solar",
+    "electromagictools:triple_compressed_terra_solar",
+    "electromagictools:triple_compressed_aqua_solar",
+    "electromagictools:triple_compressed_ignis_solar"
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:fabrico",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:desiderium",
+      "amount": 64
+    }
+  ],
+  "catalyst": "thaumaturge:recharge_pedestal",
+  "components": [
+    "minecraft:diamond_block",
+    {
+      "neoforge:ingredient_type": "neoforge:components",
+      "items": "thaumaturge:essentia_crystal",
+      "components": {
+        "thaumaturge:crystal_aspect": {
+          "aspect": "thaumaturge:perditio"
+        }
+      }
+    },
+    "thaumaturge:jar_normal",
+    "ftbic:advanced_circuit",
+    "ftbic:advanced_machine_block",
+    "ftbic:hv_battery"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:wand_charger"
+  },
+  "result": {
+    "id": "electromagictools:wand_charger"
+  }
+}

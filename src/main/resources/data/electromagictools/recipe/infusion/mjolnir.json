@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 48
+    },
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 32
+    }
+  ],
+  "catalyst": "electromagictools:the_legend",
+  "components": [
+    "electromagictools:lightning_summoner",
+    "electromagictools:lightning_summoner",
+    "thaumaturge:elemental_sword",
+    "thaumaturge:nitor_yellow",
+    "thaumaturge:focus_2",
+    "minecraft:slime_ball"
+  ],
+  "instability": 7,
+  "research": {
+    "entry": "electromagictools:mjolnir"
+  },
+  "result": {
+    "id": "electromagictools:mjolnir"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 32
+    }
+  ],
+  "catalyst": "thaumaturge:focus_2",
+  "components": [
+    "ftbic:basic_generator",
+    "ftbic:lv_battery_box",
+    "minecraft:lightning_rod",
+    "minecraft:lightning_rod",
+    "thaumaturge:essentia_crystal",
+    "thaumaturge:essentia_crystal"
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "electromagictools:focus_charging"
+  },
+  "result": {
+    "id": "thaumaturge:focus_2",
+    "components": {
+      "thaumaturge:spell": {
+        "style": "instant",
+        "root": {
+          "part": "thaumaturge:origin",
+          "children": [
+            {
+              "part": "electromagictools:charging"
+            }
+          ]
+        }
+      },
+      "minecraft:item_name": {
+        "translate": "item.electromagictools.focus_charging"
+      }
+    }
+  }
+}

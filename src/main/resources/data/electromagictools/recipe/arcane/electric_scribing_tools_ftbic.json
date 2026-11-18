@@ -1,0 +1,42 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 4
+    }
+  ],
+  "key": {
+    "Y": "ftbic:electronic_circuit",
+    "X": "thaumaturge:scribing_tools",
+    "Z": "ftbic:energy_crystal"
+  },
+  "pattern": [
+    "YXY",
+    "XZX",
+    "YXY"
+  ],
+  "research": {
+    "entry": "electromagictools:electric_scribing_tools",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:electric_scribing_tools",
+    "count": 1
+  },
+  "vis": 25
+}

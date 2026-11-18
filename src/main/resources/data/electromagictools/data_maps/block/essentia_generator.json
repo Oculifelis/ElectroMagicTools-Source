@@ -1,0 +1,46 @@
+{
+  "values": {
+    "electromagictools:potentia_generator": {
+      "aspect": "thaumaturge:potentia",
+      "fe_per_essentia": 288000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    },
+    "electromagictools:ignis_generator": {
+      "aspect": "thaumaturge:ignis",
+      "fe_per_essentia": 160000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    },
+    "electromagictools:auram_generator": {
+      "aspect": "thaumaturge:auram",
+      "fe_per_essentia": 608000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    },
+    "electromagictools:arbor_generator": {
+      "aspect": "thaumaturge:herba",
+      "fe_per_essentia": 192000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    },
+    "electromagictools:aer_generator": {
+      "aspect": "thaumaturge:aer",
+      "fe_per_essentia": 120000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    },
+    "electromagictools:lucrum_generator": {
+      "aspect": "thaumaturge:desiderium",
+      "fe_per_essentia": 912000,
+      "burn_ticks": 400,
+      "buffer": 8000000,
+      "output": 1024
+    }
+  }
+}

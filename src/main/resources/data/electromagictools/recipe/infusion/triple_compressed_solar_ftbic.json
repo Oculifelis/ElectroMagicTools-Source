@@ -1,0 +1,53 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 8
+    }
+  ],
+  "catalyst": "electromagictools:double_compressed_solar",
+  "components": [
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel",
+    "ftbic:ev_solar_panel"
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "electromagictools:compressed_solars"
+  },
+  "result": {
+    "id": "electromagictools:triple_compressed_solar"
+  }
+}

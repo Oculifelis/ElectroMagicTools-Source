@@ -1,0 +1,15 @@
+{
+  "aspect": "thaumaturge:perditio",
+  "behavior": {
+    "type": "electromagictools:explosion",
+    "strength": 1.0, "range": 64.0, "break_blocks": true, "sound": "minecraft:entity.blaze.shoot"
+  },
+  "color": 16729344,
+  "complexity": 4,
+  "fx": "thaumaturge:flame",
+  "icon": "electromagictools:textures/foci/explosion.png",
+  "research": {
+    "entry": "electromagictools:focus_explosion"
+  },
+  "vis": 3.2
+}

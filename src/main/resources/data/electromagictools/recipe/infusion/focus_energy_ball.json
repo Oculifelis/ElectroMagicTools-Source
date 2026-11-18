@@ -1,0 +1,56 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 10
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 6
+    }
+  ],
+  "catalyst": "thaumaturge:focus_2",
+  "components": [
+    "minecraft:tnt",
+    "minecraft:lightning_rod",
+    "minecraft:lightning_rod",
+    "minecraft:lightning_rod"
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "electromagictools:focus_energy_ball"
+  },
+  "result": {
+    "id": "thaumaturge:focus_2",
+    "components": {
+      "thaumaturge:spell": {
+        "style": "instant",
+        "root": {
+          "part": "thaumaturge:origin",
+          "children": [
+            {
+              "part": "electromagictools:energy_ball"
+            }
+          ]
+        }
+      },
+      "minecraft:item_name": {
+        "translate": "item.electromagictools.focus_energy_ball"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 16
+    }
+  ],
+  "catalyst": "electromagictools:electric_goggles",
+  "components": [
+    "minecraft:diamond",
+    "minecraft:gold_ingot",
+    "minecraft:diamond_helmet",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "minecraft:obsidian",
+    "thaumaturge:mechanism_simple"
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "electromagictools:nano_goggles"
+  },
+  "result": {
+    "id": "electromagictools:nano_goggles"
+  }
+}

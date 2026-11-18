@@ -1,0 +1,52 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.thaumium_wings.title",
+  "parents": [
+    "electromagictools:feather_wings"
+  ],
+  "column": 0,
+  "row": 4,
+  "icons": [
+    "electromagictools:thaumium_wings"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.thaumium_wings.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.thaumium_wings.stage_1",
+      "recipes": [
+        "electromagictools:arcane/thaumium_wings",
+        "electromagictools:arcane/thaumium_wing",
+        "electromagictools:crafting/tainted_feather"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:volatus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:metallum",
+      "amount": 3
+    }
+  ],
+  "complexity": 1
+}

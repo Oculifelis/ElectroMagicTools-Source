@@ -1,0 +1,52 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.focus_explosion.title",
+  "parents": [
+    "electromagictools:electric_magic_tools",
+    "thaumaturge:infusion"
+  ],
+  "column": 2,
+  "row": 3,
+  "icons": [
+    "electromagictools:focus_explosion"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.focus_explosion.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.focus_explosion.stage_1",
+      "recipes": [
+        "electromagictools:infusion/focus_explosion",
+        "electromagictools:infusion/focus_explosion_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

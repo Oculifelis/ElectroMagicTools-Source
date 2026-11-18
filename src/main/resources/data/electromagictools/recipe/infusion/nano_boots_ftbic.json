@@ -1,0 +1,36 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:praemunio",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:motus",
+      "amount": 48
+    }
+  ],
+  "catalyst": "electromagictools:electric_boots",
+  "components": [
+    "minecraft:diamond",
+    "ftbic:carbon_boots",
+    "ftbic:energy_crystal"
+  ],
+  "instability": 2,
+  "research": {
+    "entry": "electromagictools:nano_boots"
+  },
+  "result": {
+    "id": "electromagictools:nano_boots"
+  }
+}

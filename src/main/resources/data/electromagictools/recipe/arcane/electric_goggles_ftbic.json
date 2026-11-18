@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 8
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 8
+    }
+  ],
+  "key": {
+    "Y": "minecraft:diamond_helmet",
+    "Z": "thaumaturge:goggles_revealing",
+    "B": "minecraft:repeater",
+    "A": "ftbic:lv_battery",
+    "X": "ftbic:electronic_circuit"
+  },
+  "pattern": [
+    " Y ",
+    "AZA",
+    "BXB"
+  ],
+  "research": {
+    "entry": "electromagictools:electric_goggles",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:electric_goggles",
+    "count": 1
+  },
+  "vis": 50
+}

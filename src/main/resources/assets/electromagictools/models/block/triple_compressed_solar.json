@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "electromagictools:block/triple_compressed_solar_top",
+    "side": "electromagictools:block/solar_side",
+    "bottom": "electromagictools:block/solar_bottom"
+  }
+}

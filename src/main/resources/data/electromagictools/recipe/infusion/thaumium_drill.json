@@ -1,0 +1,44 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 16
+    }
+  ],
+  "catalyst": "minecraft:diamond_pickaxe",
+  "components": [
+    "minecraft:diamond",
+    "minecraft:diamond",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "minecraft:diamond_shovel",
+    "thaumaturge:mechanism_complex",
+    "#c:storage_blocks/redstone"
+  ],
+  "instability": 5,
+  "research": {
+    "entry": "electromagictools:thaumium_drill"
+  },
+  "result": {
+    "id": "electromagictools:thaumium_drill"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "values": {
+    "electromagictools:ethereal_processor": {
+      "ticks": 400,
+      "multiplier": 2,
+      "bonus_chance": 0.1,
+      "bonus": "thaumaturge:nugget_thaumium"
+    }
+  }
+}

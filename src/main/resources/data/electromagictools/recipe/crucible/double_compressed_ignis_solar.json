@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 16
+    }
+  ],
+  "catalyst": "electromagictools:double_compressed_solar",
+  "research": {
+    "entry": "electromagictools:ignis_solars"
+  },
+  "result": {
+    "id": "electromagictools:double_compressed_ignis_solar"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 8
+    }
+  ],
+  "catalyst": "electromagictools:potentia_generator",
+  "research": {
+    "entry": "electromagictools:ignis_generator"
+  },
+  "result": {
+    "id": "electromagictools:ignis_generator"
+  }
+}

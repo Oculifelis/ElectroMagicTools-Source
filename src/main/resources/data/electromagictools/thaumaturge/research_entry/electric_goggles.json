@@ -1,0 +1,55 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.electric_goggles.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 1,
+  "row": -2,
+  "icons": [
+    "electromagictools:electric_goggles"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.electric_goggles.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        },
+        {
+          "type": "observation",
+          "category": "thaumaturge:artifice",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.electric_goggles.stage_1",
+      "recipes": [
+        "electromagictools:arcane/electric_goggles",
+        "electromagictools:arcane/electric_goggles_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:sensus",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:machina",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

@@ -1,0 +1,12 @@
+{
+  "values": {
+    "electromagictools:armor_charging_ring": {
+      "production": 256,
+      "target": "armor"
+    },
+    "electromagictools:inventory_charging_ring": {
+      "production": 256,
+      "target": "inventory"
+    }
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.electric_cloud.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 4,
+  "row": -7,
+  "meta": [
+    "round"
+  ],
+  "icons": [
+    "electromagictools:electric_cloud"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.electric_cloud.stage_0"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:lux",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

@@ -1,0 +1,47 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    }
+  ],
+  "key": {
+    "X": "minecraft:snow_block",
+    "Y": "minecraft:carved_pumpkin",
+    "Z": "thaumaturge:focus_1"
+  },
+  "pattern": [
+    "XYX",
+    "YZY",
+    "XYX"
+  ],
+  "research": {
+    "entry": "electromagictools:focus_christmas",
+    "stage": 0
+  },
+  "result": {
+    "id": "thaumaturge:focus_1",
+    "components": {
+      "thaumaturge:spell": {
+        "style": "instant",
+        "root": {
+          "part": "thaumaturge:origin",
+          "children": [
+            {
+              "part": "electromagictools:christmas"
+            }
+          ]
+        }
+      },
+      "minecraft:item_name": {
+        "translate": "item.electromagictools.focus_christmas"
+      }
+    }
+  },
+  "vis": 25
+}

@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "front": "electromagictools:block/lucrum_generator_front",
+    "side": "electromagictools:block/essentia_generator_side",
+    "top": "electromagictools:block/lucrum_generator_top",
+    "bottom": "electromagictools:block/lucrum_generator_top"
+  }
+}

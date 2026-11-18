@@ -1,0 +1,15 @@
+{
+  "aspect": "thaumaturge:potentia",
+  "behavior": {
+    "type": "electromagictools:energy_ball",
+    "energy": 40960
+  },
+  "color": 8442111,
+  "complexity": 3,
+  "fx": "thaumaturge:spark",
+  "icon": "electromagictools:textures/foci/energy_ball.png",
+  "research": {
+    "entry": "electromagictools:focus_energy_ball"
+  },
+  "vis": 0.0
+}

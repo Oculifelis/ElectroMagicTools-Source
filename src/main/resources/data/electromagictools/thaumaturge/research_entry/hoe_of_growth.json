@@ -1,0 +1,47 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.hoe_of_growth.title",
+  "parents": [
+    "electromagictools:electric_magic_tools",
+    "thaumaturge:infusion"
+  ],
+  "column": -1,
+  "row": -4,
+  "icons": [
+    "electromagictools:hoe_of_growth"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.hoe_of_growth.stage_0",
+      "required_knowledge": [
+        {
+          "type": "theory",
+          "category": "thaumaturge:infusion",
+          "amount": 1
+        }
+      ]
+    },
+    {
+      "text": "research.electromagictools.hoe_of_growth.stage_1",
+      "recipes": [
+        "electromagictools:infusion/hoe_of_growth",
+        "electromagictools:infusion/hoe_of_growth_ftbic"
+      ]
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 5
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 3
+    }
+  ],
+  "complexity": 2
+}

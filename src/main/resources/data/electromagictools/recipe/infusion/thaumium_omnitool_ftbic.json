@@ -1,0 +1,43 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "ftbic"
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:instrumentum",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:aversio",
+      "amount": 25
+    }
+  ],
+  "catalyst": "electromagictools:thaumium_chainsaw",
+  "components": [
+    "electromagictools:thaumium_drill",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "thaumaturge:plate_thaumium",
+    "ftbic:obsidian_plate",
+    "ftbic:carbon_plate"
+  ],
+  "instability": 6,
+  "research": {
+    "entry": "electromagictools:thaumium_omnitool"
+  },
+  "result": {
+    "id": "electromagictools:thaumium_omnitool"
+  }
+}

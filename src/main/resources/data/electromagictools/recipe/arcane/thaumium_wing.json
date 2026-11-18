@@ -1,0 +1,48 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:aer",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:terra",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:ignis",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:aqua",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 4
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 4
+    }
+  ],
+  "key": {
+    "X": "electromagictools:tainted_feather",
+    "Y": "thaumaturge:plate_thaumium",
+    "Z": "thaumaturge:plate_iron"
+  },
+  "pattern": [
+    "XYZ",
+    "XYZ",
+    "XYZ"
+  ],
+  "research": {
+    "entry": "electromagictools:thaumium_wings",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:thaumium_wing",
+    "count": 1
+  },
+  "vis": 50
+}

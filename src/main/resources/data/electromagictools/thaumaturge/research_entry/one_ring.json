@@ -1,0 +1,35 @@
+{
+  "category": "electromagictools:electromagictools",
+  "name": "research.electromagictools.one_ring.title",
+  "parents": [
+    "electromagictools:electric_magic_tools"
+  ],
+  "column": 6,
+  "row": -7,
+  "meta": [
+    "round"
+  ],
+  "icons": [
+    "electromagictools:one_ring"
+  ],
+  "stages": [
+    {
+      "text": "research.electromagictools.one_ring.stage_0"
+    }
+  ],
+  "note_aspects": [
+    {
+      "aspect": "thaumaturge:alienis",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:tenebrae",
+      "amount": 3
+    },
+    {
+      "aspect": "thaumaturge:vitium",
+      "amount": 2
+    }
+  ],
+  "complexity": 1
+}

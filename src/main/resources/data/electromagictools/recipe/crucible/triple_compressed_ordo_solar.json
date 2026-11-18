@@ -1,0 +1,24 @@
+{
+  "type": "thaumaturge:crucible",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 16
+    },
+    {
+      "aspect": "thaumaturge:permutatio",
+      "amount": 16
+    }
+  ],
+  "catalyst": "electromagictools:triple_compressed_solar",
+  "research": {
+    "entry": "electromagictools:ordo_solars"
+  },
+  "result": {
+    "id": "electromagictools:triple_compressed_ordo_solar"
+  }
+}

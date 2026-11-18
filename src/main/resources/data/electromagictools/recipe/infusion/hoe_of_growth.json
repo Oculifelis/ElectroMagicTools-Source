@@ -1,0 +1,46 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:mod_loaded",
+        "modid": "ftbic"
+      }
+    }
+  ],
+  "type": "thaumaturge:infusion",
+  "aspects": [
+    {
+      "aspect": "thaumaturge:potentia",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:herba",
+      "amount": 25
+    },
+    {
+      "aspect": "thaumaturge:victus",
+      "amount": 32
+    },
+    {
+      "aspect": "thaumaturge:praecantatio",
+      "amount": 48
+    }
+  ],
+  "catalyst": "thaumaturge:elemental_hoe",
+  "components": [
+    "minecraft:diamond_block",
+    "minecraft:diamond_hoe",
+    "minecraft:bone_meal",
+    "thaumaturge:mechanism_complex",
+    "#c:storage_blocks/redstone",
+    "#minecraft:saplings"
+  ],
+  "instability": 4,
+  "research": {
+    "entry": "electromagictools:hoe_of_growth"
+  },
+  "result": {
+    "id": "electromagictools:hoe_of_growth"
+  }
+}

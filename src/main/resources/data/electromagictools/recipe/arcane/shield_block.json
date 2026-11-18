@@ -1,0 +1,31 @@
+{
+  "type": "thaumaturge:arcane_workbench_shaped",
+  "crystals": [
+    {
+      "aspect": "thaumaturge:ordo",
+      "amount": 1
+    },
+    {
+      "aspect": "thaumaturge:perditio",
+      "amount": 1
+    }
+  ],
+  "key": {
+    "X": "minecraft:glass",
+    "Y": "minecraft:obsidian"
+  },
+  "pattern": [
+    "XYX",
+    "X X",
+    "XYX"
+  ],
+  "research": {
+    "entry": "electromagictools:shield_block",
+    "stage": 0
+  },
+  "result": {
+    "id": "electromagictools:shield_block",
+    "count": 6
+  },
+  "vis": 10
+}

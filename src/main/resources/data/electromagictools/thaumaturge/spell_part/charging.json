@@ -1,0 +1,15 @@
+{
+  "aspect": "thaumaturge:potentia",
+  "behavior": {
+    "type": "electromagictools:charge",
+    "energy": 512
+  },
+  "color": 16771899,
+  "complexity": 2,
+  "fx": "thaumaturge:spark",
+  "icon": "electromagictools:textures/foci/charging.png",
+  "research": {
+    "entry": "electromagictools:focus_charging"
+  },
+  "vis": 0.2
+}

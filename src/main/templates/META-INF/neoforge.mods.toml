@@ -1,0 +1,40 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+authors="fewizz, TheSilentium, bartimaeusnek and the GTNH Team (original Electro-Magic Tools); port to Thaumaturge by Oculifelis"
+credits="Original credits: Azanor, Tombenpotter, TehNut, the IC2 team; LogicFalls for the essentia generator textures. GTNewHorizons/Electro-Magic-Tools maintainers (GPL-3.0). Thaumaturge by Leclowndu93150 and contributors. FTB Industrial Contraptions by FTB."
+description='''
+A port of Electro-Magic Tools (Thaumcraft 4 + IC2 addon, GTNH 1.7.25) to Thaumaturge on NeoForge 26.1.2.
+Energy is NeoForge FE (the transfer API), so FTB Industrial Contraptions or any FE mod can charge and power it.
+It adds electric tools and armour, essentia generators and solar panels.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="[26.1.2.71,)"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="thaumaturge"
+    type="required"
+    versionRange="${thaumaturge_version_range}"
+    ordering="AFTER"
+    side="BOTH"
+[[dependencies.${mod_id}]]
+    modId="ftbic"
+    type="optional"
+    versionRange="[26.1.2.20,)"
+    ordering="AFTER"
+    side="BOTH"
