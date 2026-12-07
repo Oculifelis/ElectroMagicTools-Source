@@ -1,6 +1,5 @@
 package com.electromagictools.spell;
 
-import com.electromagictools.item.FocusItem;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.AbstractEffectBehavior;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.SpellBehaviorType;
 import com.leclowndu93150.thaumaturge.api.spell.cast.CastContext;
@@ -30,7 +29,7 @@ public final class ChargeEffect extends AbstractEffectBehavior {
     @Override
     protected void apply(CastContext ctx, SpellTarget target, float power, int index) {
         if (target.entity().orElse(null) instanceof Player player) {
-            FocusItem.charge(player, Math.round(energy * power));
+            ArmorEnergy.charge(player, Math.round(energy * power));
             ctx.level().sendParticles(ParticleTypes.ELECTRIC_SPARK, player.getX(), player.getY(0.5), player.getZ(), 8, 0.4, 0.6, 0.4, 0.05);
         }
     }

@@ -29,7 +29,12 @@
   ],
   "catalyst": "electromagictools:wand_charger",
   "components": [
-    "electromagictools:focus_charging",
+    {
+      "neoforge:ingredient_type": "thaumaturge:focus_element",
+      "parts": [
+        "electromagictools:charging"
+      ]
+    },
     "electromagictools:quantum_chestplate",
     "minecraft:netherite_ingot",
     "minecraft:netherite_ingot"

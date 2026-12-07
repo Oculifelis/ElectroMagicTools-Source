@@ -1,6 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "electromagictools:item/focus_energy_ball"
-  }
-}

@@ -16,7 +16,6 @@ import net.minecraft.resources.Identifier;
 import com.electromagictools.item.ElectricItems;
 import com.electromagictools.item.ElectricScribingToolsItem;
 import com.electromagictools.item.ElectricToolItem;
-import com.electromagictools.item.FocusItem;
 import com.electromagictools.item.HammerItem;
 import com.electromagictools.item.LightningSummonerItem;
 import com.electromagictools.item.GrowthHoeItem;
@@ -158,12 +157,6 @@ public final class EMTRegistry {
             p -> p.stacksTo(1).rarity(Rarity.EPIC).component(TTDataComponents.STACK_WARP.get(), 0));
 
     // Wand foci, held in hand; costs in the focus data map.
-    public static final DeferredItem<FocusItem> FOCUS_EXPLOSION = focus("focus_explosion", FocusItem.Kind.EXPLOSION);
-    public static final DeferredItem<FocusItem> FOCUS_ENERGY_BALL = focus("focus_energy_ball", FocusItem.Kind.ENERGY_BALL);
-    public static final DeferredItem<FocusItem> FOCUS_SHIELD = focus("focus_shield", FocusItem.Kind.SHIELD);
-    public static final DeferredItem<FocusItem> FOCUS_CHRISTMAS = focus("focus_christmas", FocusItem.Kind.CHRISTMAS);
-    public static final DeferredItem<FocusItem> FOCUS_CHARGING = focus("focus_charging", FocusItem.Kind.CHARGING);
-    public static final DeferredItem<FocusItem> FOCUS_WAND_CHARGING = focus("focus_wand_charging", FocusItem.Kind.WAND_CHARGING);
 
     // Thor's hammers. Mjolnir hits like a diamond sword +12, The Legend +2 (the original's extra damage on top of a
     // diamond sword); the Supercharged one's extra +19 needs charge (electric_item hit_cost / hit_damage).
@@ -311,10 +304,6 @@ public final class EMTRegistry {
                         .add(Attributes.ATTACK_SPEED, new AttributeModifier(Item.BASE_ATTACK_SPEED_ID, -2.4, AttributeModifier.Operation.ADD_VALUE), EquipmentSlotGroup.MAINHAND)
                         .build());
         return durability > 0 ? p.durability(durability) : p;
-    }
-
-    private static DeferredItem<FocusItem> focus(String name, FocusItem.Kind kind) {
-        return item(name, p -> new FocusItem(p, kind), p -> p.stacksTo(1).rarity(Rarity.UNCOMMON));
     }
 
     private static DeferredBlock<EssentiaGeneratorBlock> generator(String name) {

@@ -8,7 +8,7 @@
   "column": 2,
   "row": 3,
   "icons": [
-    "electromagictools:focus_explosion"
+    "focus:electromagictools:explosion"
   ],
   "stages": [
     {

@@ -26,7 +26,12 @@
   ],
   "catalyst": "electromagictools:wand_charger",
   "components": [
-    "electromagictools:focus_charging",
+    {
+      "neoforge:ingredient_type": "thaumaturge:focus_element",
+      "parts": [
+        "electromagictools:charging"
+      ]
+    },
     "ftbic:ev_battery",
     "ftbic:iridium_plate",
     "ftbic:iridium_plate"

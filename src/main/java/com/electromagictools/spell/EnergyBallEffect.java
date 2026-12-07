@@ -1,7 +1,6 @@
 package com.electromagictools.spell;
 
 import com.electromagictools.item.EnergyBalls;
-import com.electromagictools.item.FocusItem;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.AbstractEffectBehavior;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.SpellBehaviorType;
 import com.leclowndu93150.thaumaturge.api.spell.cast.CastContext;
@@ -38,7 +37,7 @@ public final class EnergyBallEffect extends AbstractEffectBehavior {
 
     @Override
     protected void apply(CastContext ctx, SpellTarget target, float power, int index) {
-        if (ctx.caster() instanceof Player player && !FocusItem.drain(player, FocusItem.CHEST_SLOT, energy, false)) {
+        if (ctx.caster() instanceof Player player && !ArmorEnergy.drain(player, ArmorEnergy.CHEST_SLOT, energy, false)) {
             player.sendOverlayMessage(Component.translatable("message.electromagictools.focus_no_energy", energy));
             return;
         }

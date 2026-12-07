@@ -1,6 +1,5 @@
 package com.electromagictools.spell;
 
-import com.electromagictools.item.FocusItem;
 import com.leclowndu93150.thaumaturge.api.aspect.TTAspects;
 import com.leclowndu93150.thaumaturge.api.casters.ICaster;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.AbstractEffectBehavior;
@@ -59,13 +58,13 @@ public final class WandChargeEffect extends AbstractEffectBehavior {
         if (wand.isEmpty()) {
             return;
         }
-        for (int slot = FocusItem.ARMOR_START; slot < FocusItem.ARMOR_START + 4; slot++) {
-            if (!FocusItem.drain(player, slot, energyPerPiece, true)) {
+        for (int slot = ArmorEnergy.ARMOR_START; slot < ArmorEnergy.ARMOR_START + 4; slot++) {
+            if (!ArmorEnergy.drain(player, slot, energyPerPiece, true)) {
                 return;
             }
         }
-        for (int slot = FocusItem.ARMOR_START; slot < FocusItem.ARMOR_START + 4; slot++) {
-            FocusItem.drain(player, slot, energyPerPiece, false);
+        for (int slot = ArmorEnergy.ARMOR_START; slot < ArmorEnergy.ARMOR_START + 4; slot++) {
+            ArmorEnergy.drain(player, slot, energyPerPiece, false);
         }
         for (var primal : TTAspects.PRIMALS) {
             WandVisHelper.topUpCentivis(wand, primal, centivisPerPrimal, true);

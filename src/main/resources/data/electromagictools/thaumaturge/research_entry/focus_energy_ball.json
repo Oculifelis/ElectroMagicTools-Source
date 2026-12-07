@@ -8,7 +8,7 @@
   "column": 1,
   "row": 3,
   "icons": [
-    "electromagictools:focus_energy_ball"
+    "focus:electromagictools:energy_ball"
   ],
   "stages": [
     {

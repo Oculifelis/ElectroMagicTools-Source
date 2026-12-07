@@ -141,30 +141,6 @@ public final class EMTDataMaps {
         ).apply(i, ChargingRing::new));
     }
 
-    /**
-     * {@code data/<ns>/data_maps/item/focus.json}: what a wand focus costs and does. {@code vis} is taken from a
-     * wand in the hotbar (per use, or per tick for the channelled shield); {@code energy} is FE taken from worn
-     * armour (energy ball: from the chestplate; wand charging: from every piece, per tick); {@code power} is the
-     * focus's own number (explosion strength, FE given by the charging focus, vis per primal put back by wand charging).
-     */
-    public record Focus(Map<ResourceKey<IAspect>, Float> vis, int energy, float power) {
-        public static final Codec<Focus> CODEC = RecordCodecBuilder.create(i -> i.group(
-                Codec.unboundedMap(ResourceKey.codec(IAspect.REGISTRY_KEY), Codec.FLOAT).optionalFieldOf("vis", Map.of()).forGetter(Focus::vis),
-                ExtraCodecs.NON_NEGATIVE_INT.optionalFieldOf("energy", 0).forGetter(Focus::energy),
-                Codec.FLOAT.optionalFieldOf("power", 0f).forGetter(Focus::power)
-        ).apply(i, Focus::new));
-        public static final Focus NONE = new Focus(Map.of(), 0, 0);
-    }
-
-    public static final DataMapType<Item, Focus> FOCUS = DataMapType
-            .builder(ElectroMagicTools.id("focus"), Registries.ITEM, Focus.CODEC)
-            .synced(Focus.CODEC, false).build();
-
-    public static Focus focus(Holder<Item> item) {
-        Focus f = item.getData(FOCUS);
-        return f != null ? f : Focus.NONE;
-    }
-
     public static final DataMapType<Item, ChargingRing> CHARGING_RING = DataMapType
             .builder(ElectroMagicTools.id("charging_ring"), Registries.ITEM, ChargingRing.CODEC)
             .synced(ChargingRing.CODEC, false).build();
@@ -245,7 +221,6 @@ public final class EMTDataMaps {
         event.register(MACHINE);
         event.register(PROCESSOR);
         event.register(CHARGING_RING);
-        event.register(FOCUS);
     }
 
     public static @Nullable ElectricArmor armor(Holder<Item> item) {
