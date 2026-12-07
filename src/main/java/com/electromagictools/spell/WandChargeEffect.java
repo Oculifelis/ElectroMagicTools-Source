@@ -1,12 +1,11 @@
 package com.electromagictools.spell;
 
-import com.leclowndu93150.thaumaturge.api.aspect.TTAspects;
+import com.electromagictools.item.WandCharging;
 import com.leclowndu93150.thaumaturge.api.casters.ICaster;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.AbstractEffectBehavior;
 import com.leclowndu93150.thaumaturge.api.spell.behavior.SpellBehaviorType;
 import com.leclowndu93150.thaumaturge.api.spell.cast.CastContext;
 import com.leclowndu93150.thaumaturge.api.spell.cast.SpellTarget;
-import com.leclowndu93150.thaumaturge.content.wands.WandVisHelper;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -48,10 +47,15 @@ public final class WandChargeEffect extends AbstractEffectBehavior {
         if (index > 0 || !(ctx.caster() instanceof Player player)) {
             return;
         }
+        charge(player);
+    }
+
+    void charge(Player player) {
+        var aspects = WandCharging.aspects(player.level());
         ItemStack wand = ItemStack.EMPTY;
         for (int slot = 0; slot < 9 && wand.isEmpty(); slot++) {
             ItemStack s = player.getInventory().getItem(slot);
-            if (s.getItem() instanceof ICaster && TTAspects.PRIMALS.stream().anyMatch(a -> WandVisHelper.storedIn(s, a) < WandVisHelper.capacityOf(s))) {
+            if (s.getItem() instanceof ICaster && WandCharging.hasRoom(s, aspects)) {
                 wand = s;
             }
         }
@@ -66,8 +70,6 @@ public final class WandChargeEffect extends AbstractEffectBehavior {
         for (int slot = ArmorEnergy.ARMOR_START; slot < ArmorEnergy.ARMOR_START + 4; slot++) {
             ArmorEnergy.drain(player, slot, energyPerPiece, false);
         }
-        for (var primal : TTAspects.PRIMALS) {
-            WandVisHelper.topUpCentivis(wand, primal, centivisPerPrimal, true);
-        }
+        WandCharging.fill(wand, aspects, centivisPerPrimal);
     }
 }

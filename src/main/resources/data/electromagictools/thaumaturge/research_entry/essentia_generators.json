@@ -1,17 +1,20 @@
 {
   "category": "electromagictools:electromagictools",
-  "name": "research.electromagictools.aer_generator.title",
+  "name": "research.electromagictools.essentia_generators.title",
   "parents": [
     "electromagictools:potentia_generator"
   ],
   "column": -2,
-  "row": 6,
+  "row": 5,
   "icons": [
+    "electromagictools:ignis_generator",
+    "electromagictools:auram_generator",
+    "electromagictools:arbor_generator",
     "electromagictools:aer_generator"
   ],
   "stages": [
     {
-      "text": "research.electromagictools.aer_generator.stage_0",
+      "text": "research.electromagictools.essentia_generators.stage_0",
       "required_knowledge": [
         {
           "type": "theory",
@@ -21,8 +24,11 @@
       ]
     },
     {
-      "text": "research.electromagictools.aer_generator.stage_1",
+      "text": "research.electromagictools.essentia_generators.stage_1",
       "recipes": [
+        "electromagictools:crucible/ignis_generator",
+        "electromagictools:crucible/auram_generator",
+        "electromagictools:crucible/arbor_generator",
         "electromagictools:crucible/aer_generator"
       ]
     }
@@ -37,8 +43,12 @@
       "amount": 3
     },
     {
-      "aspect": "thaumaturge:aer",
-      "amount": 4
+      "aspect": "thaumaturge:ignis",
+      "amount": 2
+    },
+    {
+      "aspect": "thaumaturge:auram",
+      "amount": 2
     }
   ],
   "complexity": 1

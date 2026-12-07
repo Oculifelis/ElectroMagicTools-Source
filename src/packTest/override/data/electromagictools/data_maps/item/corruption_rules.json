@@ -1,0 +1,38 @@
+{
+  "values": {
+    "electromagictools:one_ring": {
+      "unequip_one_in": 1,
+      "stages": {
+        "worn": {
+          "maximum_corruption": 0,
+          "give": [
+            {
+              "effect": "minecraft:luck",
+              "ticks": 321,
+              "amplifier": 2
+            }
+          ]
+        },
+        "gifts": {
+          "minimum_corruption": 20,
+          "maximum_corruption": 20,
+          "give": [
+            {
+              "effect": "minecraft:glowing",
+              "ticks": 77
+            }
+          ]
+        },
+        "removed": {
+          "remove": "#electromagictools:ring_gifts",
+          "give": [
+            {
+              "effect": "minecraft:water_breathing",
+              "ticks": 88
+            }
+          ]
+        }
+      }
+    }
+  }
+}

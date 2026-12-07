@@ -16,7 +16,7 @@
   ],
   "catalyst": "electromagictools:compressed_solar",
   "research": {
-    "entry": "electromagictools:ignis_solars"
+    "entry": "electromagictools:infused_solars"
   },
   "result": {
     "id": "electromagictools:compressed_ignis_solar"

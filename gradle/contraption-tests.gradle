@@ -1,0 +1,32 @@
+sourceSets.main.java.srcDir 'src/packTest/java'
+tasks.withType(Jar).configureEach { exclude '**/ContraptionPackCheck*' }
+
+['defaults', 'override'].each { mode ->
+    def runName = 'rule' + mode.capitalize()
+    def testDir = layout.buildDirectory.dir('contraption-tests/' + mode).get().asFile
+    neoForge.runs.create(runName) {
+        server()
+        gameDirectory = testDir
+        programArgument '--nogui'
+        jvmArgument '-Djava.awt.headless=true'
+        systemProperty 'electromagictools.packOverride', (mode == 'override').toString()
+    }
+    tasks.named('run' + runName.capitalize()) {
+        doFirst {
+            testDir.mkdirs()
+            java.nio.file.Files.deleteIfExists(new File(testDir, 'contraption-rules.passed').toPath())
+            new File(testDir, 'eula.txt').text = 'eula=true\n'
+            new File(testDir, 'server.properties').text = 'server-ip=127.0.0.1\nserver-port=0\nonline-mode=false\nlevel-seed=0\n'
+            if (mode == 'override') {
+                project.copy {
+                    from file('src/packTest/override')
+                    into new File(testDir, 'world/datapacks/contraption_override')
+                }
+            }
+        }
+        doLast {
+            def marker = new File(testDir, 'contraption-rules.passed')
+            if (!marker.isFile() || marker.text != mode) throw new GradleException('Contraption rules failed: ' + mode)
+        }
+    }
+}

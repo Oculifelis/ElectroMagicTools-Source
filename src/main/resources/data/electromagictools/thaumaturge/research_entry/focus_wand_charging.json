@@ -27,10 +27,7 @@
     },
     {
       "text": "research.electromagictools.focus_wand_charging.stage_1",
-      "recipes": [
-        "electromagictools:infusion/focus_wand_charging",
-        "electromagictools:infusion/focus_wand_charging_ftbic"
-      ]
+      "recipes": []
     }
   ],
   "note_aspects": [

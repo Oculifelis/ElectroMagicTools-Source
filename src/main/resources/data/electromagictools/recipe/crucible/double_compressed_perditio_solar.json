@@ -16,7 +16,7 @@
   ],
   "catalyst": "electromagictools:double_compressed_solar",
   "research": {
-    "entry": "electromagictools:perditio_solars"
+    "entry": "electromagictools:infused_solars"
   },
   "result": {
     "id": "electromagictools:double_compressed_perditio_solar"

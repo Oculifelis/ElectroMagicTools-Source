@@ -16,7 +16,7 @@
   ],
   "catalyst": "electromagictools:triple_compressed_solar",
   "research": {
-    "entry": "electromagictools:ordo_solars"
+    "entry": "electromagictools:infused_solars"
   },
   "result": {
     "id": "electromagictools:triple_compressed_ordo_solar"

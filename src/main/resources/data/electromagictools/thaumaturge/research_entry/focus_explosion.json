@@ -28,10 +28,7 @@
     },
     {
       "text": "research.electromagictools.focus_explosion.stage_1",
-      "recipes": [
-        "electromagictools:infusion/focus_explosion",
-        "electromagictools:infusion/focus_explosion_ftbic"
-      ]
+      "recipes": []
     }
   ],
   "note_aspects": [

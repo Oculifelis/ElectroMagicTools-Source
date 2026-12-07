@@ -28,10 +28,7 @@
     },
     {
       "text": "research.electromagictools.focus_shield.stage_1",
-      "recipes": [
-        "electromagictools:infusion/focus_shield",
-        "electromagictools:infusion/focus_shield_ftbic"
-      ]
+      "recipes": []
     }
   ],
   "note_aspects": [

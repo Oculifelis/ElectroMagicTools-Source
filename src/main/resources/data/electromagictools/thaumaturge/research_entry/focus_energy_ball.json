@@ -28,10 +28,7 @@
     },
     {
       "text": "research.electromagictools.focus_energy_ball.stage_1",
-      "recipes": [
-        "electromagictools:infusion/focus_energy_ball",
-        "electromagictools:infusion/focus_energy_ball_ftbic"
-      ]
+      "recipes": []
     }
   ],
   "note_aspects": [

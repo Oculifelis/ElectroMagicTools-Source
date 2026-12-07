@@ -27,9 +27,7 @@
     },
     {
       "text": "research.electromagictools.focus_christmas.stage_1",
-      "recipes": [
-        "electromagictools:arcane/focus_christmas"
-      ]
+      "recipes": []
     }
   ],
   "note_aspects": [

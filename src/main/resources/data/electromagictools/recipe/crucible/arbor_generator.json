@@ -12,7 +12,7 @@
   ],
   "catalyst": "electromagictools:potentia_generator",
   "research": {
-    "entry": "electromagictools:arbor_generator"
+    "entry": "electromagictools:essentia_generators"
   },
   "result": {
     "id": "electromagictools:arbor_generator"

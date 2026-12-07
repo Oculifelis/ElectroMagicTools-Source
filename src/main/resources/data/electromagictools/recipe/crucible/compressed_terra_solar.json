@@ -16,7 +16,7 @@
   ],
   "catalyst": "electromagictools:compressed_solar",
   "research": {
-    "entry": "electromagictools:terra_solars"
+    "entry": "electromagictools:infused_solars"
   },
   "result": {
     "id": "electromagictools:compressed_terra_solar"

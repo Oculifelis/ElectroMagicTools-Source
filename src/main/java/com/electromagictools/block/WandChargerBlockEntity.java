@@ -2,10 +2,9 @@ package com.electromagictools.block;
 
 import com.electromagictools.EMTDataMaps;
 import com.electromagictools.EMTRegistry;
-import com.leclowndu93150.thaumaturge.api.aspect.TTAspects;
+import com.electromagictools.item.WandCharging;
 import com.leclowndu93150.thaumaturge.api.casters.ICaster;
 import com.leclowndu93150.thaumaturge.api.items.RechargeAccess;
-import com.leclowndu93150.thaumaturge.content.wands.WandVisHelper;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.Level;
@@ -75,15 +74,7 @@ public class WandChargerBlockEntity extends BlockEntity {
             int full = be.spec.amount();
             double done;
             if (stack.getItem() instanceof ICaster) {
-                int added = 0;
-                for (var primal : TTAspects.PRIMALS) {
-                    int give = Math.min(full, WandVisHelper.capacityOf(stack) - WandVisHelper.storedIn(stack, primal));
-                    if (give > 0) {
-                        WandVisHelper.topUpCentivis(stack, primal, give, true);
-                        added += give;
-                    }
-                }
-                done = added / (double) (full * TTAspects.PRIMALS.size());
+                done = WandCharging.fill(stack, WandCharging.aspects(level), full);
             } else {
                 done = RechargeAccess.rechargeItemBlindly(stack, null, Math.max(1, full / 100)) / (double) Math.max(1, full / 100);
             }

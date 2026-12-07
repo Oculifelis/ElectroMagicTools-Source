@@ -1,0 +1,159 @@
+{
+  "values": {
+    "electromagictools:one_ring": {
+      "unequip_one_in": 5,
+      "stages": {
+        "gifts": {
+          "one_in": 55,
+          "give": [
+            {
+              "effect": "minecraft:invisibility",
+              "ticks": 2000,
+              "amplifier": 4
+            },
+            {
+              "effect": "minecraft:resistance",
+              "ticks": 2000,
+              "amplifier": 4
+            },
+            {
+              "effect": "minecraft:hunger",
+              "ticks": 2000
+            },
+            {
+              "effect": "minecraft:speed",
+              "ticks": 2000,
+              "amplifier": 1,
+              "minimum_corruption": 3001
+            },
+            {
+              "effect": "minecraft:strength",
+              "ticks": 2000,
+              "amplifier": 1,
+              "minimum_corruption": 1001
+            },
+            {
+              "effect": "minecraft:haste",
+              "ticks": 2000,
+              "amplifier": 1,
+              "minimum_corruption": 6001
+            }
+          ]
+        },
+        "worn": {
+          "maximum_corruption": 0,
+          "give": [
+            {
+              "effect": "minecraft:invisibility",
+              "ticks": 2000,
+              "amplifier": 4
+            },
+            {
+              "effect": "minecraft:resistance",
+              "ticks": 2000,
+              "amplifier": 4
+            }
+          ]
+        },
+        "heavy": {
+          "minimum_corruption": 61,
+          "maximum_corruption": 399,
+          "one_in": 100,
+          "give": [
+            {
+              "effect": "minecraft:mining_fatigue",
+              "ticks": 200,
+              "amplifier": 3
+            },
+            {
+              "effect": "minecraft:blindness",
+              "ticks": 500,
+              "amplifier": 4,
+              "alternative": "minecraft:nausea"
+            }
+          ]
+        },
+        "falters": {
+          "minimum_corruption": 31,
+          "one_in": 80,
+          "remove": "#electromagictools:ring_gifts",
+          "give": [
+            {
+              "effect": "minecraft:mining_fatigue",
+              "ticks": 400,
+              "amplifier": 3
+            },
+            {
+              "effect": "minecraft:nausea",
+              "ticks": 200,
+              "amplifier": 1
+            }
+          ]
+        },
+        "arms": {
+          "minimum_corruption": 150,
+          "maximum_corruption": 7999,
+          "one_in": 150,
+          "give": [
+            {
+              "effect": "minecraft:mining_fatigue",
+              "ticks": 600,
+              "amplifier": 4
+            },
+            {
+              "effect": "minecraft:weakness",
+              "ticks": 600,
+              "amplifier": 4
+            }
+          ]
+        },
+        "flung": {
+          "minimum_corruption": 700,
+          "maximum_corruption": 7999,
+          "one_in": 150,
+          "remove": [
+            "minecraft:resistance"
+          ]
+        },
+        "wither": {
+          "minimum_corruption": 1000,
+          "one_in": 500,
+          "remove": [
+            "minecraft:resistance"
+          ],
+          "give": [
+            {
+              "effect": "minecraft:wither",
+              "ticks": 100,
+              "amplifier": 4
+            }
+          ]
+        },
+        "ring_warp": {
+          "minimum_corruption": 60,
+          "one_in": 100
+        },
+        "wearer_warp": {
+          "minimum_corruption": 60,
+          "one_in": 300,
+          "roll": 2
+        },
+        "corrupts": {
+          "minimum_corruption": 180,
+          "one_in": 290,
+          "roll": 1
+        },
+        "removed": {
+          "remove": "#electromagictools:ring_gifts",
+          "give": [
+            {
+              "effect": "minecraft:nausea",
+              "ticks": 200,
+              "amplifier": 1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

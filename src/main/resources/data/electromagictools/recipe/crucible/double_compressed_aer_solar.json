@@ -16,7 +16,7 @@
   ],
   "catalyst": "electromagictools:double_compressed_solar",
   "research": {
-    "entry": "electromagictools:aer_solars"
+    "entry": "electromagictools:infused_solars"
   },
   "result": {
     "id": "electromagictools:double_compressed_aer_solar"

@@ -1,0 +1,10 @@
+{
+  "values": [
+    "minecraft:invisibility",
+    "minecraft:resistance",
+    "minecraft:strength",
+    "minecraft:speed",
+    "minecraft:jump_boost",
+    "minecraft:haste"
+  ]
+}

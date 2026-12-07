@@ -1,5 +1,6 @@
 package com.electromagictools;
 
+import com.electromagictools.item.CorruptionRules;
 import com.leclowndu93150.thaumaturge.api.aspect.IAspect;
 import com.mojang.serialization.Codec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
@@ -210,6 +211,9 @@ public final class EMTDataMaps {
             .builder(ElectroMagicTools.id("essentia_generator"), Registries.BLOCK, EssentiaGenerator.CODEC)
             .synced(EssentiaGenerator.CODEC, false).build();
 
+    public static final DataMapType<Item, CorruptionRules> CORRUPTION_RULES = DataMapType
+            .builder(ElectroMagicTools.id("corruption_rules"), Registries.ITEM, CorruptionRules.CODEC).build();
+
     private EMTDataMaps() {
     }
 
@@ -221,6 +225,7 @@ public final class EMTDataMaps {
         event.register(MACHINE);
         event.register(PROCESSOR);
         event.register(CHARGING_RING);
+        event.register(CORRUPTION_RULES);
     }
 
     public static @Nullable ElectricArmor armor(Holder<Item> item) {
